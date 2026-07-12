@@ -14,3 +14,10 @@ Smart Roomie is a comprehensive hostel management and room allocation system des
 - **Automated Matching Engine**: An intelligent algorithm that pairs students to rooms based on their submitted preferences.
 - **Manual Overrides**: Admins can manually assign or reassign rooms as necessary.
 - **Database Tools**: Scripts to verify database integrity and generate mock data for testing.
+
+## 🛠️ Technology Stack
+
+- **Backend**: Python, FastAPI (served via Uvicorn).
+- **Database**: SQLite (managed via SQLAlchemy or native sqlite3 wrappers).
+- **Frontend**: Vanilla HTML5, CSS3, and JavaScript. No heavy frontend frameworks to ensure fast loading times.
+- **Scripts**: `generate-test-data.py` for mocking and `check_database.py` for debugging.
