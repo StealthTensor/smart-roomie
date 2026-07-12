@@ -21,3 +21,24 @@ Smart Roomie is a comprehensive hostel management and room allocation system des
 - **Database**: SQLite (managed via SQLAlchemy or native sqlite3 wrappers).
 - **Frontend**: Vanilla HTML5, CSS3, and JavaScript. No heavy frontend frameworks to ensure fast loading times.
 - **Scripts**: `generate-test-data.py` for mocking and `check_database.py` for debugging.
+
+## 📂 Project Structure
+
+```text
+/smart-roomie
+├── backend/
+│   ├── app/
+│   │   ├── __init__.py        # Package initialization
+│   │   ├── database.py        # Database connection & querying logic
+│   │   ├── main.py            # FastAPI application entry point
+│   │   ├── matching.py        # Algorithmic matching for students to rooms
+│   │   ├── models.py          # Data structures / ORM models
+│   │   └── requirements.txt   # Python dependencies
+│   └── smartroomie.db         # SQLite database file
+├── frontend/
+│   ├── assests/               # Contains main.js and styles.css
+│   ├── index.html             # Student application portal
+│   └── admin.html             # Administrative dashboard
+├── check_database.py          # Diagnostics tool for database state
+└── generate-test-data.py      # Generates mock data for development
+```
