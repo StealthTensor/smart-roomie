@@ -42,3 +42,43 @@ Smart Roomie is a comprehensive hostel management and room allocation system des
 ├── check_database.py          # Diagnostics tool for database state
 └── generate-test-data.py      # Generates mock data for development
 ```
+
+## 🚀 Getting Started
+
+### Prerequisites
+- **Python 3.8+** installed on your system.
+- Basic knowledge of terminal/command prompt.
+
+### Installation & Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/StealthTensor/smart-roomie.git
+   cd smart-roomie
+   ```
+
+2. **Setup Backend**
+   ```bash
+   cd backend/app
+   python -m venv venv
+   source venv/bin/activate  # On Windows use: venv\Scripts\activate
+   pip install -r requirements.txt
+   ```
+
+3. **Run the API Server**
+   ```bash
+   uvicorn main:app --reload
+   ```
+
+4. **Launch the Frontend**
+   Simply open `frontend/index.html` in your web browser for the student view, or `frontend/admin.html` to access the admin dashboard.
+
+### Testing & Data Generation
+To populate the database with mock data for testing, run:
+```bash
+python generate-test-data.py
+```
+To verify the database state:
+```bash
+python check_database.py
+```
